@@ -483,7 +483,7 @@
     {
       "id": "frontiermath_erdos",
       "inEci": false,
-      "models": 18,
+      "models": 19,
       "randomBaseline": 0,
       "releaseDate": "2026-09-03",
       "scoreCeiling": 100,
@@ -1261,7 +1261,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-04T13:37:00.764Z",
+  "generatedAt": "2026-12-04T21:38:36.618Z",
   "models": [
     {
       "benchmarks": {
@@ -14033,16 +14033,16 @@
       },
       "capabilities": {
         "promptCaching": true,
-        "reasoning": null,
+        "reasoning": true,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": true
       },
       "coding": [],
-      "contextWindow": 1000000,
+      "contextWindow": 1048576,
       "firstSeenAt": "2026-12-04T13:37:00.764Z",
       "id": "alibaba/qwen4-35b-a3b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "Apache-2.0",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -14054,12 +14054,12 @@
           "text"
         ]
       },
-      "name": "Qwen4 35B A3B",
-      "openWeights": null,
+      "name": "Qwen4 35B-A3B",
+      "openWeights": true,
       "params": {
         "activeB": 3,
-        "confidence": "estimated",
-        "totalB": 35
+        "confidence": "exact",
+        "totalB": 56.82
       },
       "pricing": {
         "cachedInputPerMTok": 0.003,
@@ -14068,15 +14068,19 @@
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
-        "contextWindow": "vercel-gateway",
-        "maxOutput": "vercel-gateway",
-        "modalities": "vercel-gateway",
-        "name": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
         "params.activeB": "derived",
-        "params.totalB": "derived",
-        "pricing.cachedInputPerMTok": "vercel-gateway",
-        "pricing.inputPerMTok": "vercel-gateway",
-        "pricing.outputPerMTok": "vercel-gateway",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "vercel-gateway",
         "releaseDatePrecision": "vercel-gateway",
         "vendorId": "derived"
@@ -17814,6 +17818,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "frontiermath_erdos",
+          "score": 2.94,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontiermath_tier_4_v2",
           "score": 100,
           "source": "epoch.ai",
@@ -19119,6 +19131,77 @@
       "retiredAt": null,
       "scores": [],
       "slug": "anthropic-claude-mythos-5-1",
+      "trainingComputeFlop": null,
+      "vendorId": "anthropic"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 1000000,
+      "firstSeenAt": "2026-12-04T21:38:36.618Z",
+      "id": "anthropic/claude-mythos-5.2",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Mythos 5.2",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 4,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.2,
+        "inputPerMTok": 8,
+        "outputPerMTok": 40
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "contextWindow": "openrouter",
+        "maxOutput": "openrouter",
+        "modalities": "openrouter",
+        "name": "derived",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "litellm",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
+        "releaseDate": "openrouter",
+        "releaseDatePrecision": "openrouter",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-09",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "anthropic-claude-mythos-5-2",
       "trainingComputeFlop": null,
       "vendorId": "anthropic"
     },
@@ -35281,7 +35364,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.13,
         "inputPerMTok": 0.273,
-        "outputPerMTok": 0.43
+        "outputPerMTok": 0.42
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -38784,7 +38867,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.27,
-        "outputPerMTok": 1
+        "outputPerMTok": 1.07
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -50471,9 +50554,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.05,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.3
+        "cachedInputPerMTok": 0.0375,
+        "inputPerMTok": 0.0675,
+        "outputPerMTok": 0.225
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -95359,7 +95442,7 @@
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
       },
-      "releaseDate": "2024-01-01",
+      "releaseDate": "2025-01-21",
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [],
@@ -95505,7 +95588,7 @@
         "scores": "derived",
         "vendorId": "derived"
       },
-      "releaseDate": "2024-01-01",
+      "releaseDate": "2025-01-21",
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [
@@ -112430,22 +112513,22 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-04T13:37:00.764Z",
+      "fetchedAt": "2026-12-04T21:38:36.618Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-04T13:37:00.764Z",
+      "fetchedAt": "2026-12-04T21:38:36.618Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 351 行；去重后 436 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-04T13:37:00.764Z",
-      "note": "请求 360 个开源模型，成功 359，失败 1",
+      "fetchedAt": "2026-12-04T21:38:36.618Z",
+      "note": "请求 361 个开源模型，成功 360，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-04T13:37:00.764Z",
+      "fetchedAt": "2026-12-04T21:38:36.618Z",
       "note": "7334 条（对话类 4999 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
@@ -112455,18 +112538,18 @@
       "ok": false
     },
     "lmarena": {
-      "fetchedAt": "2026-12-04T13:37:00.764Z",
+      "fetchedAt": "2026-12-04T21:38:36.618Z",
       "note": "7/7 个分榜，共 360 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-04T13:37:00.764Z",
-      "note": "models.json 681 条；api.json 327 provider / 9842 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-04T21:38:36.618Z",
+      "note": "models.json 682 条；api.json 327 provider / 9863 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-04T13:37:00.764Z",
-      "note": "469 条；已剔除 artificial_analysis 216 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-04T21:38:36.618Z",
+      "note": "474 条；已剔除 artificial_analysis 216 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -112475,7 +112558,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-04T13:37:00.764Z",
+      "fetchedAt": "2026-12-04T21:38:36.618Z",
       "note": "530 条（language 327 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
