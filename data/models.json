@@ -1261,7 +1261,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-06T21:29:03.911Z",
+  "generatedAt": "2026-12-07T10:30:07.156Z",
   "models": [
     {
       "benchmarks": {
@@ -10882,7 +10882,7 @@
         "totalB": 35.95
       },
       "pricing": {
-        "cachedInputPerMTok": 0.107,
+        "cachedInputPerMTok": 0.108,
         "inputPerMTok": 0.375,
         "outputPerMTok": 2.25
       },
@@ -28059,12 +28059,11 @@
         "pricing.outputPerMTok": "openrouter",
         "releaseDate": "openrouter",
         "releaseDatePrecision": "openrouter",
-        "retiredAt": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-11-10",
       "releaseDatePrecision": "day",
-      "retiredAt": "2026-11-11",
+      "retiredAt": null,
       "scores": [],
       "slug": "baidu-ernie-5-5-flash-preview",
       "trainingComputeFlop": null,
@@ -32303,8 +32302,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.007,
-        "inputPerMTok": 0.2574,
-        "outputPerMTok": 1.0287
+        "inputPerMTok": 0.29,
+        "outputPerMTok": 0.89
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -50065,7 +50064,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.04,
         "inputPerMTok": 0.092,
-        "outputPerMTok": 0.2992
+        "outputPerMTok": 0.299
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -50554,9 +50553,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0375,
-        "inputPerMTok": 0.0675,
-        "outputPerMTok": 0.225
+        "cachedInputPerMTok": 0.05,
+        "inputPerMTok": 0.09,
+        "outputPerMTok": 0.3
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -112793,22 +112792,22 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-06T21:29:03.911Z",
+      "fetchedAt": "2026-12-07T10:30:07.156Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-06T21:29:03.911Z",
+      "fetchedAt": "2026-12-07T10:30:07.156Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 351 行；去重后 436 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-06T21:29:03.911Z",
+      "fetchedAt": "2026-12-07T10:30:07.156Z",
       "note": "请求 362 个开源模型，成功 361，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-06T21:29:03.911Z",
+      "fetchedAt": "2026-12-07T10:30:07.156Z",
       "note": "7341 条（对话类 4999 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
@@ -112818,17 +112817,17 @@
       "ok": false
     },
     "lmarena": {
-      "fetchedAt": "2026-12-06T21:29:03.911Z",
+      "fetchedAt": "2026-12-07T10:30:07.156Z",
       "note": "7/7 个分榜，共 360 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-06T21:29:03.911Z",
-      "note": "models.json 685 条；api.json 327 provider / 9888 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-07T10:30:07.156Z",
+      "note": "models.json 685 条；api.json 327 provider / 9890 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-06T21:29:03.911Z",
+      "fetchedAt": "2026-12-07T10:30:07.156Z",
       "note": "464 条；已剔除 artificial_analysis 217 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -112838,7 +112837,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-06T21:29:03.911Z",
+      "fetchedAt": "2026-12-07T10:30:07.156Z",
       "note": "531 条（language 328 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
